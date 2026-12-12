@@ -1,14 +1,32 @@
- # Hi, I'm Ibrahim 👋
-🎓 B.Sc Computer Science(2023–2026) – Pune University<br><br>
+Hi there, I'm Ibrahim Qureshi 👋
 
-💡 Full Stack Developer<br><br>
+🎓 MSc Computer Science Student
+☁️ Aspiring AWS Cloud Engineer
+🐍 Python Developer
 
 # 🚀 About Me
-🔍 I am currently working on MERN Stack<br>
-📊 Passionate about AI<br><br>
+
+I'm a Computer Science postgraduate student interested in Cloud Computing, Python Development, and building practical technology solutions.
+
+Currently, I'm learning AWS and strengthening my Python programming skills through hands-on practice and projects.
+
+🌱 Learning Python and AWS Cloud Computing
+
+☁️ Exploring Amazon EC2, S3, IAM, Lambda and RDS
+
+💻 Interested in Cloud Engineering and Software Development
+
+🎯 Working towards building real-world cloud projects
+
+📍 Based in Pune, India
 
 # 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+
+Programming: Python
+
+Cloud: AWS EC2, S3, IAM, Lambda, RDS
+
+Tools: Git, GitHub
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ibrahimmmm.18) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/ibrahim-qureshi-50862a36a) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:qureshiibrahim43@gmail.com) 
