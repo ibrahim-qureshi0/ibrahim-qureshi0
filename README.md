@@ -1,8 +1,8 @@
 Hi there, I'm Ibrahim Qureshi 👋
 
-🎓 MSc Computer Science Student
-☁️ Aspiring AWS Cloud Engineer
-🐍 Python Developer
+🎓 MSc Computer Science Student<br>
+☁️ Aspiring AWS Cloud Engineer<br>
+🐍 Python Developer<br><br>
 
 
 # 🚀 About Me
@@ -19,7 +19,7 @@ Currently, I'm learning AWS and strengthening my Python programming skills throu
 
 🎯 Working towards building real-world cloud projects
 
-📍 Based in Pune, India
+📍 Based in Pune, India<br>
 
 
 # 💻 Tech Stack:
